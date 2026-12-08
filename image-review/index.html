@@ -1,6 +1,6 @@
 <!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="robots" content="noindex,nofollow"><link rel="icon" href="/assets/favicon.svg?cv=3c112a3e067c" type="image/svg+xml">
+<meta name="robots" content="noindex,nofollow"><link rel="icon" href="/assets/favicon.svg?cv=db06d0fea7b2" type="image/svg+xml">
 <title>Image Review | CardVector</title>
 <style>
 :root{color-scheme:dark;font-family:system-ui,-apple-system,sans-serif;background:#091320;color:#edf4fc}
@@ -62,7 +62,7 @@ button.secondary{background:#2f4a63;color:#f1f7fc}button:disabled{opacity:.5;cur
  .review-card .review-advanced .suggestions{max-width:100%}
 }
 </style></head>
-<body><header><a href="/"><img src="/assets/cardvector-twin-arrow.svg?cv=3c112a3e067c" alt="CardVector"></a><a href="/status/">Development Dashboard</a></header>
+<body><header><a href="/"><img src="/assets/cardvector-twin-arrow.svg?cv=db06d0fea7b2" alt="CardVector"></a><a href="/status/">Development Dashboard</a></header>
 <main><div class="eyebrow">CARDVECTOR · ADMINISTRATION</div><h1>Image Review</h1><p class="note" id="build-version">Review build 183 · source-independent image approval</p>
 <p class="muted">Sets with staged Cloudflare R2 image candidates appear here, even if only part of the set is ready. Preview artwork and confirm the card printing before approval.</p>
 <section id="access" class="panel"><h2>Administrator sign-in</h2><p id="access-message" role="status">Checking administrator session…</p>
@@ -91,9 +91,9 @@ button.secondary{background:#2f4a63;color:#f1f7fc}button:disabled{opacity:.5;cur
 </dialog>
 </main>
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
-<script src="/kaggle-catalog.js?v=20261113-candidates&cv=3c112a3e067c"></script>
-<script src="/r2-set-mappings.js?v=20261115-journey-probe&cv=3c112a3e067c"></script>
-<script src="/r2-artwork-test.js?v=20261116-csv-feedback2&cv=3c112a3e067c"></script>
+<script src="/kaggle-catalog.js?v=20261113-candidates&cv=db06d0fea7b2"></script>
+<script src="/r2-set-mappings.js?v=20261115-journey-probe&cv=db06d0fea7b2"></script>
+<script src="/r2-artwork-test.js?v=20261116-csv-feedback2&cv=db06d0fea7b2"></script>
 <script>
 (()=>{"use strict";
 const $=id=>document.getElementById(id);
@@ -460,7 +460,7 @@ function detail(card,review){
    // Manual path changes that are not staged must still match a verified
    // indexed image in the same set folder.
    const staged=eligibleStagedCard(card,review);
-   if(value==="approved"&&!staged&&!found.some(x=>x.r.path.replace(/^archive\\//,"")===path)){cardMessage("Approval blocked: image is not staged or verified for this card.",true);return;}
+   if(value==="approved"&&!staged&&!found.some(x=>x.r.path.replace(/^archive\//,"")===path)){cardMessage("Approval blocked: image is not staged or verified for this card.",true);return;}
    if(value==="approved"&&!staged&&!verifiedFolderFor(card.set_id)&&!folderAllowedForSet(card.set_id,temporaryFolder?.folder)){cardMessage("Approval blocked: select the correct set-specific R2 folder.",true);return;}
    if(value==="approved"&&!window.confirm("Save this approved image to the private catalog? Public search will not change."))return;
    cardMessage("Saving review decision…");
