@@ -1,6 +1,6 @@
 <!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="robots" content="noindex,nofollow"><link rel="icon" href="/assets/favicon.svg?cv=4c538f39d17b" type="image/svg+xml">
+<meta name="robots" content="noindex,nofollow"><link rel="icon" href="/assets/favicon.svg?cv=7c18fd5b8161" type="image/svg+xml">
 <title>Image Review | CardVector</title>
 <style>
 :root{color-scheme:dark;font-family:system-ui,-apple-system,sans-serif;background:#091320;color:#edf4fc}
@@ -62,7 +62,7 @@ button.secondary{background:#2f4a63;color:#f1f7fc}button:disabled{opacity:.5;cur
  .review-card .review-advanced .suggestions{max-width:100%}
 }
 </style></head>
-<body><header><a href="/"><img src="/assets/cardvector-twin-arrow.svg?cv=4c538f39d17b" alt="CardVector"></a><a href="/status/">Development Dashboard</a></header>
+<body><header><a href="/"><img src="/assets/cardvector-twin-arrow.svg?cv=7c18fd5b8161" alt="CardVector"></a><a href="/status/">Development Dashboard</a></header>
 <main><div class="eyebrow">CARDVECTOR · ADMINISTRATION</div><h1>Image Review</h1><p class="note" id="build-version">Review build 181 · automatic next review batch</p>
 <p class="muted">Sets with staged Cloudflare R2 image candidates appear here, even if only part of the set is ready. Preview artwork and confirm the card printing before approval.</p>
 <section id="access" class="panel"><h2>Administrator sign-in</h2><p id="access-message" role="status">Checking administrator session…</p>
@@ -91,9 +91,9 @@ button.secondary{background:#2f4a63;color:#f1f7fc}button:disabled{opacity:.5;cur
 </dialog>
 </main>
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
-<script src="/kaggle-catalog.js?v=20261113-candidates&cv=4c538f39d17b"></script>
-<script src="/r2-set-mappings.js?v=20261115-journey-probe&cv=4c538f39d17b"></script>
-<script src="/r2-artwork-test.js?v=20261116-csv-feedback2&cv=4c538f39d17b"></script>
+<script src="/kaggle-catalog.js?v=20261113-candidates&cv=7c18fd5b8161"></script>
+<script src="/r2-set-mappings.js?v=20261115-journey-probe&cv=7c18fd5b8161"></script>
+<script src="/r2-artwork-test.js?v=20261116-csv-feedback2&cv=7c18fd5b8161"></script>
 <script>
 (()=>{"use strict";
 const $=id=>document.getElementById(id);
@@ -586,6 +586,7 @@ async function approveBulkSelected(){
  if(bulkBusy||!bulkSelected.size)return;
  const eligible=readyBulkEntries();
  const selected=eligible.filter(card=>bulkSelected.has(card.provider_id));
+ const pageCardCount=records.length;
  if(selected.length!==bulkSelected.size){
   $("bulk-progress").textContent="Some selected images are not loaded or no longer eligible. Review those cards before retrying.";
   return;
@@ -624,7 +625,7 @@ async function approveBulkSelected(){
    records=records.filter(card=>card.image_status!=="matched");
    if(!records.length)$("cards").append(element("p","muted","No more cards on this page. Select Next or Refresh to continue."));
   }
-  const completedEntirePage=approved===selected.length&&selected.length===records.length&&failures.length===0;
+  const completedEntirePage=approved===selected.length&&selected.length===pageCardCount&&failures.length===0;
   if(approved)await loadClaims().catch(()=>{});
   if(completedEntirePage&&$("filter").value==="uploaded"){
    // The pending list shrinks after each approval. Returning to its first
