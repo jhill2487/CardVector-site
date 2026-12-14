@@ -1,8 +1,8 @@
 {
   "source_repository": "jhill2487/CardVector",
   "source_path": "Docs/",
-  "source_commit": "e258d2ec2922e98270677e468fa7fd77d0278056",
-  "generated_at": "2026-12-14T01:51:51+00:00",
+  "source_commit": "dc8f8e20b0e052cce0c65ae4930acb1887288adb",
+  "generated_at": "2026-12-14T13:51:05+00:00",
   "public_files": [
     "index.html",
     "404.html",
@@ -67,5 +67,5 @@
     "sell/index.html",
     "sitemap.xml"
   ],
-  "market_brief_count": 20
+  "market_brief_count": 21
 }
