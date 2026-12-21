@@ -1,6 +1,62 @@
 {
   "posts": [
     {
+      "slug": "pokemon-card-selling-fees-minimum-offer",
+      "label": "CardVector Market Brief",
+      "title": "Pok\u00e9mon Card Selling Fees: How to Set a Minimum Acceptable Offer",
+      "seoTitle": "Pok\u00e9mon Card Selling Fees: How to Set a Minimum Acceptable Offer",
+      "date": "2026-12-21",
+      "author": "CardVector",
+      "category": "Marketplace Economics",
+      "status": "published",
+      "summary": "Calculate your minimum Pok\u00e9mon card selling price using fees, postage, acquisition costs and target profit before accepting a collector's purchase offer.",
+      "description": "Calculate your minimum Pok\u00e9mon card selling price using fees, postage, acquisition costs and target profit before accepting a collector's purchase offer.",
+      "searchIntent": "",
+      "targetKeywords": [],
+      "tags": [
+        "Pokemon",
+        "Marketplace Economics",
+        "Seller Education",
+        "CardVector"
+      ],
+      "affiliateLinks": [],
+      "source_path": "content/market-briefs/2026-12-21-pokemon-card-selling-fees-minimum-offer.md",
+      "sections": [
+        {
+          "heading": "Introduction",
+          "body": "A collector offers $45 for a Pok\u00e9mon card listed at $50. Is accepting the offer a good decision? The answer depends on more than the five-dollar difference. A seller who acquired the card cheaply and can fulfill the order efficiently may welcome the offer. Another seller with a higher acquisition cost and more expensive shipping may lose money on the same transaction.\n\nUnderstanding Pok\u00e9mon card selling fees is useful because it allows sellers to establish a minimum acceptable offer before negotiating. It also helps buyers understand why a reasonable offer on one marketplace may not produce the same outcome on another."
+        },
+        {
+          "heading": "Start with the amount you actually receive",
+          "body": "A card's advertised price is not the seller's income after expenses. The buyer may pay for postage separately, while the marketplace may charge fees on some or all of that shipping revenue. Sales tax collected and remitted by a marketplace is generally not money available to the seller, even when it forms part of a fee calculation.\n\nKeep four figures separate when evaluating an offer:\n\n- The asking price is what the seller advertises.\n- The buyer's offer is a proposed purchase amount, not a completed sale.\n- The completed sale price is the agreed transaction amount after the purchase occurs.\n- Net proceeds are what remains after applicable selling and fulfillment expenses.\n\nA market price estimate may help establish a reasonable negotiating range, but it cannot tell an individual seller what their proceeds will be. The seller must calculate that independently."
+        },
+        {
+          "heading": "Identify the expenses that change with each sale",
+          "body": "### Marketplace and payment fees\n\nDifferent marketplaces use different fee structures. Some charge a percentage of the sale plus a fixed transaction charge. Others distinguish between marketplace commissions, payment processing, optional services and fulfillment programs.\n\nFor example, the official [TCGplayer fee schedule](https://help.tcgplayer.com/hc/en-us/articles/201357836-TCGplayer-Fees) describes separate commission and transaction charges for ordinary marketplace sellers, with different arrangements for participating programs. The official [eBay selling fees guide](https://www.ebay.com/help/selling/fees/fees-sellers?id=4822) likewise explains category-based selling fees and order charges.\n\nNeither platform's headline percentage should be treated as a universal deduction for every seller. Check the applicable account type, category, fee base, caps and any optional services before quoting a buyer.\n\n### Postage and packaging\n\nInclude the actual expected cost of shipping, protective materials and any additional service required for the order. A shipping charge paid by the buyer is revenue that offsets these expenses; it does not eliminate them.\n\nA seller should also distinguish between a shipment that can be fulfilled economically and one that requires a more expensive service under the marketplace's rules or the seller's own risk policy. The correct method depends on the actual order, not simply the value printed on a price guide.\n\n### Acquisition cost and other expenses\n\nRecord what the card cost to acquire. For cards purchased as part of a larger lot, use a consistent and documented allocation method rather than assuming every remaining card has zero cost.\n\nIf an order requires extra preparation, authentication or other paid services, include those costs when applicable. Do not deduct the same expense twice if it is already reflected in a marketplace payout estimate."
+        },
+        {
+          "heading": "Calculate your minimum acceptable Pok\u00e9mon card offer",
+          "body": "A simplified model can help sellers establish a negotiating floor. Assume that the buyer pays one total amount before tax, the percentage fee applies to that amount, and the remaining costs are fixed for the order.\n\nThe formula is:\n\n**Minimum buyer payment = (acquisition cost + fulfillment costs + fixed fee + target profit) / (1 \u2212 percentage fee)**\n\nThis is a planning model, not a quotation of any marketplace's actual fee schedule. If fees are assessed on sales tax, capped, tiered or calculated differently across services, use the platform's actual calculation instead.\n\n### A hypothetical single-card sale\n\nSuppose a seller has the following estimated costs:\n\n| Expense or target | Amount |\n|---|---:|\n| Card acquisition cost | $30.00 |\n| Postage and packaging | $4.00 |\n| Fixed transaction charge | $0.30 |\n| Target profit | $8.00 |\n| Assumed percentage fee | 12% |\n\nThe minimum buyer payment is $42.30 divided by 0.88, or approximately $48.07 when rounded upward to the nearest cent.\n\nIf the buyer offers $45 with shipping included, the estimated profit is $5.30. If the buyer pays $50 including shipping, the estimated profit is $9.70. Both offers may be profitable, but only the second reaches the seller's stated target.\n\nThese figures are entirely illustrative. They are not recorded sales, current Pok\u00e9mon card valuations or CardVector fee rates."
+        },
+        {
+          "heading": "Separate your profit target from your break-even point",
+          "body": "A minimum offer can mean different things. One seller may want to recover acquisition and fulfillment costs without a loss. Another may require a specific profit per order. A third may need to clear slow-moving inventory to free up cash.\n\nIn the hypothetical example, the break-even buyer payment is approximately $38.98, while the payment needed to earn eight dollars is $48.07. Confusing those thresholds can lead to inconsistent negotiation.\n\nSet a normal target and a separate exception policy. If you decide to accept less than your normal target, identify the reason. Perhaps you need working capital, the card no longer fits your inventory strategy, or the buyer is willing to purchase additional items.\n\nAn acquisition cost is important for measuring realized profit, but it does not establish what the market owes you. If comparable completed sales consistently fall below your cost, holding out for a particular margin may not be realistic. Review the evidence and decide whether recovering capital is preferable to continuing to hold the card.\n\nOur [guide to Pok\u00e9mon card liquidity](/market-briefs/pokemon-card-liquidity-time-to-sell/) explains why selling time is another variable worth considering."
+        },
+        {
+          "heading": "What buyers should know when making offers",
+          "body": "A buyer does not need access to a seller's private cost records to make a credible offer. Start by identifying the exact printing and acceptable condition, then compare relevant completed sales and currently available alternatives.\n\nState whether your proposed amount includes shipping. A $45 card offer plus $5 shipping is not the same as a $45 delivered offer. Taxes and any applicable buyer-side charges should also be considered when establishing your own spending limit.\n\nAvoid treating a seller's refusal as evidence that the card is overpriced. The seller may have different fulfillment costs or a different willingness to sell. Equally, a seller's minimum acceptable price does not establish fair market value.\n\nIf the two sides cannot agree, declining the transaction is a valid outcome. Neither party needs to manufacture a compromise that fails their own requirements."
+        },
+        {
+          "heading": "Use a consistent offer worksheet",
+          "body": "Before responding to a buyer, sellers can record the card identifier, condition, acquisition cost, proposed item price, shipping revenue, expected fees, fulfillment expense and estimated profit. After a completed transaction, replace estimates with actual amounts.\n\nReview differences periodically. If postage or packaging regularly exceeds estimates, adjust the worksheet. If optional selling services generate additional charges, include them rather than relying on an outdated percentage. This creates a repeatable decision process instead of a new calculation based on intuition for every offer.\n\nA buyer-driven marketplace such as the one [CardVector](/) is developing can benefit from clear purchase requirements and sellers who know their own acceptable terms. A visible buyer request is a potential opportunity, not a guarantee of profit or a completed sale."
+        },
+        {
+          "heading": "Conclusion",
+          "body": "Calculate your selling floor before negotiating, distinguish break-even from target profit, and compare proposed transactions using consistent assumptions. Buyers should communicate exact card requirements and delivered spending limits. Sellers should evaluate actual net proceeds rather than the headline price alone.\n\nA successful offer is one that satisfies both parties' requirements, not necessarily one that matches a published market estimate."
+        }
+      ]
+    },
+    {
       "slug": "2026-12-15-tcg-industry-product-watch",
       "label": "CardVector Market Brief",
       "title": "CardVector TCG Industry & Product Watch \u2014 2026-12-15",
