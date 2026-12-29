@@ -1,6 +1,54 @@
 {
   "posts": [
     {
+      "slug": "2026-12-29-tcg-industry-product-watch",
+      "label": "CardVector Market Brief",
+      "title": "CardVector TCG Industry & Product Watch \u2014 2026-12-29",
+      "seoTitle": "TCG News: Pok\u00e9mon Prize Packs and Early 2027 Release Dates",
+      "date": "2026-12-29",
+      "author": "CardVector",
+      "category": "TCG Industry & Product Watch",
+      "status": "published",
+      "summary": "Track confirmed Pok\u00e9mon prize pack distribution, holiday Cyberpunk card reveals, Magic store promotions and early 2027 trading card game release dates.",
+      "description": "Track confirmed Pok\u00e9mon prize pack distribution, holiday Cyberpunk card reveals, Magic store promotions and early 2027 trading card game release dates.",
+      "searchIntent": "",
+      "targetKeywords": [],
+      "tags": [
+        "TCG News",
+        "Pokemon",
+        "Magic",
+        "CardVector"
+      ],
+      "affiliateLinks": [],
+      "source_path": "content/market-briefs/2026-12-29-tcg-industry-product-watch.md",
+      "sections": [
+        {
+          "heading": "Executive Summary",
+          "body": "The holiday week has produced relatively little major physical trading card news, but several approaching distribution milestones deserve attention. Pok\u00e9mon's official prize pack announcement confirms the January 1 start previously discussed in secondary reporting, while Magic's local-store promotion expands to additional regions in January. Cyberpunk TCG published fresh card previews on Christmas Day, and publisher calendars show a concentrated series of releases from late January through February. Buyers and sellers should distinguish promotional eligibility, advance previews and actual inventory availability rather than treating them as interchangeable signals of market supply."
+        },
+        {
+          "heading": "Top Industry Developments",
+          "body": "### 1. Pok\u00e9mon confirms January league prize pack distribution\n\n**Announcement: December 17, 2026; distribution begins January 1, 2027.**\n\nThe Pok\u00e9mon Company has confirmed that participating organized-play stores will begin distributing Prize Pack Series Ten at the start of January. The packs contain six cards drawn from a selection of more than 100 cards associated with Mega Evolution expansions. The cards carry the organized-play stamp, and the publisher explicitly notes that distribution differs by location.\n\nThis official confirmation resolves the uncertainty identified in last week's report. It does not establish how many copies of any individual card will enter circulation.\n\nCollectors seeking stamped cards should check local league participation requirements and identify the exact printing they want. Sellers should avoid promising specific cards before opening packs or otherwise obtaining inventory. A regular expansion printing is not an automatic substitute for its stamped counterpart.\n\nSource: [Pok\u00e9mon official announcement](https://www.pokemon.com/us/news/receive-play-pokemon-prize-pack-series-ten-at-your-local-play-pokemon-store).\n\n### 2. Magic's Sol Ring promotion expands geographically\n\n**Announcement: December 4, 2026; next regional start January 8, 2027.**\n\nWizards of the Coast is offering a retro-frame foil Sol Ring through participating Wizards Play Network stores. Qualifying purchases of sealed Magic products totaling $50 or the local equivalent earn the promotional card, subject to availability. North America, Japan and Asia-Pacific began on December 11; remaining regions are scheduled to begin January 8.\n\nThe staggered schedule matters for international sellers. A promotion beginning in one territory does not demonstrate that inventory is available in another. Buyers comparing acquisition costs should distinguish the cost of qualifying purchases from the secondary-market asking price of the individual promo.\n\nSource: [Wizards promotion announcement](https://magic.wizards.com/en/news/announcements/love-your-local-game-store-returns-with-a-new-sol-ring-promo).\n\n### 3. Cyberpunk TCG publishes holiday card previews\n\n**Announcement: December 25, 2026.**\n\nWeirdCo revealed four additional cards from Edgerunners: Burn Bright, an upcoming 2027 product. The previews include character-associated equipment and other cards tied to the Edgerunners setting. The announcement also directs readers to a discussion with the game's lead designer.\n\nFor collectors following newer games, this provides concrete information about future card designs rather than an indication of current stock. Sellers can use official previews to prepare accurate catalog descriptions, but should not infer print quantities, rarity premiums or guaranteed fulfillment from the reveal. The holiday announcement does not provide an exact release day, so this product is excluded from the dated calendar below.\n\nSource: [Cyberpunk TCG holiday reveals](https://cyberpunktcg.com/blog/holiday-card-reveals).\n\n### 4. Digimon's next extra booster approaches\n\n**Initial announcement: May 7, 2026; release January 22, 2027.**\n\nBandai's Malevolent VII extra booster is approaching its confirmed January launch. The official product specification identifies 81 card types and additional alternate artwork or design treatments. Its focus on the Seven Great Demon Lords was established in the publisher's May product roadmap.\n\nCollectors can begin defining which characters and treatments they want, while sellers can prepare separate inventory records for standard and alternate versions. The published card-type count is not a statement about individual pull rates or production volume.\n\nSources: [May roadmap](https://world.digimoncard.com/news/bcg_2026-05-report.php), [EX-14 product specifications](https://world.digimoncard.com/products/pack/ex-14/)."
+        },
+        {
+          "heading": "Upcoming Release Calendar",
+          "body": "Confirmed publisher dates through February 27, 2027; North American or English-language schedules unless specified. Dates may change.\n\n| Date | Game | Product or milestone |\n| --- | --- | --- |\n| Jan. 22 | Digimon | [Malevolent VII EX-14](https://world.digimoncard.com/products/pack/ex-14/) |\n| Jan. 23 | Pok\u00e9mon | [Flowing Fists prereleases begin](https://press.pokemon.com/en/MEDIA-ALERT-Z-Mega-Evolution-Pokemon-to-Debut-in-New-Pokemon-Trading-C) |\n| Jan. 27 | Yu-Gi-Oh! | [Immortal Phoenix official tournament store launch](https://www.yugioh-card.com/en/products/imph/) |\n| Jan. 29 | Yu-Gi-Oh! | Immortal Phoenix general launch |\n| Jan. 29 | Gundam | [Blazing Fist GD07](https://www.gundam-gcg.com/en/products/gd07.html) |\n| Jan. 29 | Magic | [Nauctis prerelease begins](https://wpn.wizards.com/en/news/nauctis-the-sunken-realm-dates-and-details) |\n| Feb. 5 | Magic | [Nauctis: The Sunken Realm](https://magic.wizards.com/en/products/nauctis-the-sunken-realm) |\n| Feb. 5 | Lorcana | [Into the Inkdark prerelease](https://www.ravensburger.us/en-US/discover_/into-the-inkdark) |\n| Feb. 6 | Pok\u00e9mon | Flowing Fists retail launch |\n| Feb. 12 | Lorcana | Into the Inkdark general release |\n| Feb. 26 | Gundam | [Cosmic Crisis EB02](https://www.gundam-gcg.com/en/products/list.php) |"
+        },
+        {
+          "heading": "Supply & Availability Watch",
+          "body": "No material industry-wide production increase or broad reprint announcement was verified in this review. One Piece remains on the watchlist, but no significant new development was independently established for this edition. Retail availability and regional allocations remain separate from publisher release dates. Pok\u00e9mon's prize pack announcement and Magic's promotion specify distribution channels, not aggregate quantities."
+        },
+        {
+          "heading": "Emerging Trends",
+          "body": "**Regional and channel-specific access:** The Pok\u00e9mon and Magic announcements demonstrate that promotional supply can depend on store participation, geography and eligibility. These conditions matter when evaluating whether a seller can actually fulfill a request.\n\n**Concentrated release windows:** The calendar shows several major games launching products within a short period. Buyers with finite budgets can prioritize exact singles rather than committing to every sealed release. Sellers can plan purchasing and fulfillment around confirmed dates without assuming demand will rise uniformly across games."
+        },
+        {
+          "heading": "What to Watch Next",
+          "body": "- January 1: Pok\u00e9mon league distribution begins; watch for confirmed availability of individual stamped cards.\n- January 22\u201329: Digimon, Pok\u00e9mon, Yu-Gi-Oh! and Gundam milestones create overlapping inventory planning deadlines.\n- February 5\u201312: Magic, Pok\u00e9mon and Lorcana releases offer opportunities to compare actual buyer requests with available singles.\n\nCardVector's buyer-driven marketplace focus makes these distinctions particularly relevant: a clearly specified card request is more actionable than generalized interest in a forthcoming expansion. Neither an announcement nor a listing establishes a completed transaction."
+        }
+      ]
+    },
+    {
       "slug": "pokemon-card-condition-buyer-flexibility",
       "label": "CardVector Market Brief",
       "title": "Pok\u00e9mon Card Condition: How Flexible Buyers Find Better Matches",
